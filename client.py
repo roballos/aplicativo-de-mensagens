@@ -20,9 +20,8 @@ def ReceberMensagem(sock):
 # c é client. variavel que representa o socket do cliente
 c = s.socket(s.AF_INET, s.SOCK_STREAM)
 # COLOCAR IP  ↓ ↓ SERVIDOR
-ip = input("Digite o IP do servidor: ")
-porta = int(input("Digite a porta do servidor: "))
-c.connect((ip, porta))
+
+c.connect(("127.0.0.1", 5050))
 print("Conectado")
 
 nome = input("Insira o seu nome: ")
